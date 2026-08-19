@@ -18,44 +18,173 @@ body {
   width: 100%;
   height: 100vh;
   display: grid;
-  grid-template-columns: 45% 55%;
-  overflow: hidden;
+  grid-template-columns: 65% 35%;
+  overflow-x: hidden;
 }
 .container .box1 {
   background-color: transparent;
 }
+.container .box2 .light {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: white;
+  position: absolute;
+  filter: blur(85px);
+}
 .container .box2 {
   width: 80%;
-  height: 91.5vh;
+  height: auto;
   background-color: #111419;
   border: 1px solid #dfb06a;
-  border-radius: 10px;
+  border-radius: 20px;
   position: relative;
-  margin-left: auto;
-  margin-top: 50px;
+  left: 10%;
+  top: 4%;
 }
 .container .box2 .sun {
-  color: white;
   position: relative;
-  margin-left: 560px;
-  margin-top: 20px;
+  text-align: right;
+  padding: 10PX 0;
+}
+.container .box2 .sun SVG {
+  color: white;
+  margin: 10px 20px;
 }
 .container .box2 .welicon {
   position: relative;
+  text-align: center;
 }
 .container .box2 .welicon img {
   width: 20%;
   height: 20%;
-  position: relative;
-  left: 40%;
-  top: 55px;
+  margin-top: 30px;
 }
 .container .box2 .welicon h2 {
   color: white;
   font-weight: 600;
+}
+.container .box2 .holder {
+  padding: 0 25px;
+  color: white;
+  margin: 20px 0;
+}
+.container .box2 .holder label {
+  color: rgb(216, 203, 203);
+  font-size: 14px;
+}
+.container .box2 .holder .input {
+  border: 1px solid #222121;
+  display: flex;
+  text-align: center;
+  border-radius: 8px;
+  background-color: #212833;
+  padding: 5px;
+  gap: 7px;
+  margin-top: 6px;
   position: relative;
+}
+.container .box2 .holder .input :nth-child(3) {
+  position: absolute;
+  right: 10px;
+}
+.container .box2 .holder .input input {
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+.container .box2 .FP {
+  padding: 0 25px;
+  text-align: right;
+  margin-top: -15px;
+}
+.container .box2 .FP a {
+  text-decoration: none;
+  color: #dfb06a;
+  font-size: 12px;
+}
+.container .box2 .log-button {
+  background-color: #dfb06a;
+  width: 82%;
+  position: relative;
+  left: 9%;
+  padding: 6px 0;
+  border-radius: 8px;
+  margin-top: 15px;
+  border: none;
+}
+.container .box2 .liner {
+  position: relative;
+  text-align: center;
+  justify-content: center;
+  margin: 15px;
+}
+.container .box2 .liner .line {
+  height: 1px;
+  background-color: rgb(65, 64, 46);
+  position: relative;
+  width: 88%;
+  left: 6%;
+}
+.container .box2 .liner span {
+  font-size: 12px;
+  position: relative;
+  background-color: #111419;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  width: 95px;
+  left: calc(50% - 47.5px);
+  margin-top: -10px;
+  color: rgb(136, 136, 130);
+}
+.container .box2 .gg-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.container .box2 .gg-button button {
+  background-color: transparent;
+  border-radius: 8px;
+  border: 1px solid #212218;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 15px;
+  width: 145px;
+}
+.container .box2 #footer {
   display: flex;
   text-align: center;
   justify-content: center;
-  top: 52px;
+  position: relative;
+  margin-top: 35px;
+}
+.container .box2 #footer p {
+  color: rgb(158, 154, 154);
+  font-size: 12px;
+}
+.container .box2 #footer p a {
+  text-decoration: none;
+  color: #dfc7a4;
+}
+
+@media screen and (max-width: 800px) {
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .container .box1 {
+    display: none;
+  }
+  .container .box2 {
+    left: 0;
+  }
+  .container .box2 .gg-button button {
+    width: 115px;
+  }
 }/*# sourceMappingURL=style.css.map */
